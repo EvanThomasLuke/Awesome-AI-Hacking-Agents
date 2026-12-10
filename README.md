@@ -225,6 +225,8 @@ https://projectzero.googleblog.com/2024/10/from-naptime-to-big-sleep.html
 
 # Other (WIP) and TODO Merge
 
+- [x402.fored.id / oleg-x402-tools](https://github.com/foredstudio/oleg-x402-tools) — 334+ Base & Polygon USDC x402 pay-per-call security & developer APIs (`https://x402.fored.id/.well-known/x402`) and 663+ MCP tools (`https://x402.fored.id/mcp`) for autonomous security agents.
+
 https://github.com/qriousec/colony_agent
 https://github.com/adshao/flounder
 https://github.com/vulhunt-re/vulhunt
