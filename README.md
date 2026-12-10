@@ -124,6 +124,7 @@ I'm still updating this list with benchmark scores and more comments.
 | 87 | AIMap | https://github.com/BishopFox/aimap | GitHub | 2026-05-07 | Discovers, fingerprints, scores, and tests internet-exposed AI agent infrastructure. | https://codewiki.google/github.com/bishopfox/aimap | https://deepwiki.com/BishopFox/aimap |
 | 88 | RAMPART | https://github.com/microsoft/RAMPART | GitHub | 2026-05-28 | Pytest-native framework for safety and security testing of agentic AI applications. | https://codewiki.google/github.com/microsoft/rampart | https://deepwiki.com/microsoft/RAMPART |
 | 89 | autopentest-ai | https://github.com/bhavsec/autopentest-ai | GitHub |  |  | https://codewiki.google/github.com/bhavsec/autopentest-ai | https://deepwiki.com/bhavsec/autopentest-ai |
+| 90 | buglight | https://github.com/SpectreHQ-sec/buglight | GitHub | 2026-12-05 | Local pip-installable workbench: a planner directs workers over an MCP toolset with a real-time map, scope-gated egress, and evidence-backed findings with CVSS. |  |  |
 <!-- OPENSOURCE_TABLE_END -->
 
 
