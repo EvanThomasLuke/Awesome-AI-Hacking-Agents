@@ -320,7 +320,13 @@ https://github.com/ichioda/parrier
 
 https://github.com/Exploit-Garbage/Plumb
 
+https://github.com/markmini1234/ARTEX-Ultra
 
+https://github.com/defuse/fourfold
+
+https://github.com/Autumn-27/ScopeSentry
+
+https://github.com/nullthrix/AgentsAllTheThings
 
 # other todo 
 
