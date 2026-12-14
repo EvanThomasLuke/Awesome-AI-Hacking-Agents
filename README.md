@@ -330,7 +330,7 @@ https://github.com/nullthrix/AgentsAllTheThings
 
 https://github.com/AleksaZatezalo/PhrakAgent
 
-
+https://github.com/fatkz/devox
 
 # other todo 
 
