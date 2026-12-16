@@ -201,6 +201,7 @@ https://projectzero.googleblog.com/2024/10/from-naptime-to-big-sleep.html
 * qriousec https://qriousec.github.io/
 * Revelion ai https://www.revelion.ai/
 * RunSybil https://www.runsybil.com
+* Scavenger Security Labs (Web3 & Smart Contract Security MCP + x402 API) https://api.leanupjs.org/docs
 * Shinobi Security https://shinobi.security
 * SPLX https://splx.ai/
 * Terra Security https://www.terra.security
