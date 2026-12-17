@@ -199,6 +199,7 @@ https://projectzero.googleblog.com/2024/10/from-naptime-to-big-sleep.html
 * Pentera https://pentera.io/
 * PentX https://pentx.ai/
 * qriousec https://qriousec.github.io/
+* Reactive Security https://reactive.security/ai-penetration-testing/
 * Revelion ai https://www.revelion.ai/
 * RunSybil https://www.runsybil.com
 * Shinobi Security https://shinobi.security
