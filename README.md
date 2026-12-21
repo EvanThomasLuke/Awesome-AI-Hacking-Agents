@@ -182,6 +182,7 @@ https://projectzero.googleblog.com/2024/06/project-naptime.html
 https://projectzero.googleblog.com/2024/10/from-naptime-to-big-sleep.html
 * CalypsoAI https://calypsoai.com/
 * Casco https://casco.com/
+* CodeWall https://codewall.ai/
 * Corridor dev https://corridor.dev/
 * Dreadnode https://dreadnode.io/
 * Hacktron https://www.hacktron.ai/
