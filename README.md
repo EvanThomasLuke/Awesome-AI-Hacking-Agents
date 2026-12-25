@@ -190,6 +190,7 @@ https://projectzero.googleblog.com/2024/10/from-naptime-to-big-sleep.html
 * Horizon3.ai — https://horizon3.ai/
 * Hound https://cyberhound.ai/
 * KinoSec https://kinosec.ai/
+* MATT Security — https://www.matt.security/
 * MindFort https://mindfort.ai/
 * Mindgard https://mindgard.ai/
 * Novee https://novee.security/
